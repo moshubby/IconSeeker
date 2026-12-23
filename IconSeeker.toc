@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: IconSeeker
+## Version: 1.0.0
+## Author: moshubby
+## Notes: Search macro icons by theme, colour, class and keywords.
+## SavedVariables: IconSeekerDB
+
+Data.lua
+Search.lua
+IconSeeker.lua
